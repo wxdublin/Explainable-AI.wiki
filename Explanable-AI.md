@@ -1,3 +1,6 @@
+## Resources
+https://github.com/h2oai/mli-resources
+
 ## Open Sources
 https://github.com/marcotcr/lime
 https://github.com/marcoancona/DeepExplain
