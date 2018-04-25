@@ -1,6 +1,9 @@
 ## Resources
 https://github.com/h2oai/mli-resources
 
+## Papers
+https://distill.pub/2018/building-blocks/
+
 ## Open Sources
 https://github.com/marcotcr/lime
 https://github.com/marcoancona/DeepExplain
