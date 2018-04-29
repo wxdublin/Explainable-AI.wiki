@@ -3,6 +3,10 @@ https://github.com/h2oai/mli-resources
 
 ## Papers
 https://distill.pub/2018/building-blocks/
+http://www.math.ku.dk/~peters/jonas_files/
+
+## Conferences
+http://interpretable.ml/
 
 ## Open Sources
 https://github.com/marcotcr/lime
